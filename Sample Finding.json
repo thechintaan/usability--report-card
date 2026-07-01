@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "product": "Nua",
+    "domain": "Consumer health & wellness",
+    "screen": "Home Page — Menstrual Phase",
+    "stakes": "Moderate",
+    "date": "2025-06-30"
+  },
+  "score": {
+    "total": 85,
+    "maximum": 130,
+    "percentage": 65.4,
+    "instances": 13
+  },
+  "findings": [
+    {
+      "id": 1,
+      "severity": "critical",
+      "element": "Promo Banner",
+      "title": "Discount badge shows '00%' while all products show 10% off",
+      "heuristics": ["Visibility of System Status", "Consistency & Standards"],
+      "issue": "The promotional banner's discount badge shows '00%' — either a broken or unfilled dynamic value, directly contradicting the 10% discounts visible on all three product cards below it.",
+      "impact": "Undermines trust in every price shown on the page, not just the banner."
+    },
+    {
+      "id": 2,
+      "severity": "critical",
+      "element": "Phase Label",
+      "title": "Hero text reads 'MENSTURAL' — misspelled on the most prominent recurring element",
+      "heuristics": ["Aesthetic Integrity"],
+      "issue": "The circular progress component reads 'MENSTURAL PHASE' instead of 'MENSTRUAL PHASE'.",
+      "impact": "A visible spelling error on the single most-viewed element directly undercuts the app's carefully established trustworthy, gentle tone — every day a user opens the app."
+    },
+    {
+      "id": 3,
+      "severity": "minor",
+      "element": "Quick Log",
+      "title": "Two Quick Log buttons with no visible distinction between them",
+      "heuristics": ["Consistency & Standards"],
+      "issue": "The hero ring and the '14 days of showing up' banner both surface a 'Quick Log' button — unclear whether they're the same action or two distinct flows sharing an identical label.",
+      "impact": "A user could log the wrong thing without realising it, if the two buttons do different things."
+    },
+    {
+      "id": 4,
+      "severity": "minor",
+      "element": "Floating + Button",
+      "title": "Floating '+' has an unclear relationship to the Log tab beneath it",
+      "heuristics": ["Recognition Rather Than Recall"],
+      "issue": "A black circular '+' visually overlaps the bottom nav bar — unclear whether it replaces or duplicates the Log tab's function.",
+      "impact": "Adds a small 'which one do I tap?' moment on a primary navigation element."
+    },
+    {
+      "id": 5,
+      "severity": "minor",
+      "element": "Trend Chart",
+      "title": "Mood/Energy/Pain lines are differentiated by color alone",
+      "heuristics": ["Accommodation"],
+      "issue": "Three overlapping lines use only color to stay distinguishable. A legend exists but the lines lack a secondary differentiator (dashes, shapes).",
+      "impact": "Red/orange — two of the three line colors — are a common color-vision confusion pair, affecting a non-trivial share of users."
+    },
+    {
+      "id": 6,
+      "severity": "well",
+      "element": "Daily Suggestion Cards",
+      "title": "Four day-specific, medically sensible suggestions — not generic wellness content",
+      "heuristics": ["Goal Accomplishment and Satisfaction", "Match Between System and Real World"],
+      "issue": null,
+      "impact": "Iron repletion on a heavy-flow day is medically grounded. 'Permission to cancel one thing' speaks directly to how someone on Day 2 actually feels. Genuinely useful, not generic."
+    },
+    {
+      "id": 7,
+      "severity": "well",
+      "element": "Hero Copy",
+      "title": "Personalised, gentle tone with an in-context 'Why this could be happening' link",
+      "heuristics": ["Human Limitations", "Help and Documentation"],
+      "issue": null,
+      "impact": "Meets the user where she likely is emotionally on a heavy-flow day, and offers help exactly when it's relevant rather than as a buried FAQ."
+    },
+    {
+      "id": 8,
+      "severity": "well",
+      "element": "Calendar Strip",
+      "title": "Today's date is visually distinct — immediate orientation, no effort required",
+      "heuristics": ["Visibility of System Status"],
+      "issue": null,
+      "impact": "Small but effective orientation cue. No work required to find where 'now' sits in the week."
+    },
+    {
+      "id": 9,
+      "severity": "well",
+      "element": "Safe Space Prompt",
+      "title": "No-judgment, no-records framing with a clear entry point",
+      "heuristics": ["User Support", "Human Limitations"],
+      "issue": null,
+      "impact": "Directly addresses the hesitation someone might feel asking a sensitive menstrual health question — meaningfully important in a domain where stigma is a real barrier."
+    }
+  ],
+  "scorecard": {
+    "critical_issues": [
+      "Visibility of System Status",
+      "Consistency & Standards",
+      "Aesthetic Integrity"
+    ],
+    "impact_themes": [
+      "Broken promotional pricing undermines commerce trust",
+      "Recurring typo on most-viewed element undercuts brand tone"
+    ],
+    "opportunities": [
+      "Fix the '00%' templating bug in the promo banner",
+      "Correct 'MENSTURAL' → 'MENSTRUAL' on the phase label",
+      "Clarify whether the two Quick Log buttons are one action or two",
+      "Resolve the floating '+' and Log tab relationship",
+      "Add a non-color differentiator to the trend chart"
+    ]
+  }
+}
